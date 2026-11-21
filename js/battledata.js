@@ -1544,6 +1544,8 @@ altazashapophis:1476+52,
 altazashapophisresonant:1476+53,
 scarciqboba:1476+54,
 scarciqbobaresonant:1476+55,
+altazashlighthouse:1476+56,
+altazashlighthouseresonant:1476+57,
 
 
 parasfnf:1536+0,

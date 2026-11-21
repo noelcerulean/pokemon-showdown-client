@@ -79,6 +79,8 @@ exports.BattlePokemonSprites = {
 	altazashauroraresonant:{num:-617},
 	altazashapophis:{num:-617},
 	altazashapophisresonant:{num:-617},
+	altazashlighthouse:{num:-617},
+	altazashlighthouseresonant:{num:-617},
 	fofoam:{num:-594},
 	fofoampaz:{num:-594},
 	fofoamcarmalot:{num:-594},

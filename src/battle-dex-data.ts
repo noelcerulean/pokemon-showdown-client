@@ -554,6 +554,8 @@ const BattlePokemonIconIndexes: {[id: string]: number} = {
 	altazashapophisresonant: 1476 + 53,
 	scarciqboba: 1476 + 54,
 	scarciqbobaresonant: 1476 + 55,
+	altazashlighthouse: 1476 + 56,
+	altazashlighthouseresonant: 1476 + 57,
 
 	//fnf custom mons
 	parasfnf: 1536 + 0,
