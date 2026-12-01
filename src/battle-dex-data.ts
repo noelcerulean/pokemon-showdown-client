@@ -944,6 +944,7 @@ const BattlePokemonIconIndexes: {[id: string]: number} = {
 	blossomane: 1536 + 254,
 	cosmutt: 1536 + 255,
 	stardog: 1536 + 256,
+	venustoisemega: 1536 + 257,
 
 	//hypnomons
 	ano: 304,

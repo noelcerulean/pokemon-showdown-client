@@ -760,6 +760,9 @@ text+="<p class=\"movetag\">&#x2713; Pulse <small>(boosted by Mega Launcher)</sm
 if(move.flags.bullet&&ability==='highcaliber'){
 text+="<p class=\"movetag\">&#x2713; Bullet-like <small>(boosted by High Caliber)</small></p>";
 }
+if(move.flags.bullet&&ability==='thickcaliber'){
+text+="<p class=\"movetag\">&#x2713; Bullet-like <small>(boosted by Thick Caliber)</small></p>";
+}
 if(move.flags.bite&&ability==='strongjaw'){
 text+="<p class=\"movetag\">&#x2713; Bite <small>(boosted by Strong Jaw)</small></p>";
 }

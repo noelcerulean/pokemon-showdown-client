@@ -33,7 +33,7 @@ Config.customcolors = {
 	'zarel': 'aeo'
 };
 /*** Begin automatically generated configuration ***/
-Config.version = "0.11.2 (9c0b65a4)";
+Config.version = "0.11.2 (ac483a3a)";
 
 Config.routes = {
 	root: 'fnf-showdown.herokuapp.com',

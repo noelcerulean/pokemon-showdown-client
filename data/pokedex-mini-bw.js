@@ -133,6 +133,7 @@ exports.BattlePokemonSpritesBW = {
 	blastoisemega:{num:9},
 	blastoisegmax:{num:9},
 	venustoise:{num:-507},
+	venustoisemega:{num:-507},
 	crocky:{num:-541},
 	flymolcky:{num:-575},
 	flymolckyrascal:{num:-575},
